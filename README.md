@@ -1,106 +1,120 @@
 # 🎅 Secret Santa, Sorted
 
-### Make Secret Santa simple, fun, and fair.
+**Make Secret Santa simple, fun, and fair.**
 
-**The names are in. The mystery is on. Let the gifting begin!** 🎁
-
-Secret Santa, Sorted is a Python-powered web app that makes organizing Secret Santa easier. Create your group, add participants, set pairing rules, generate fair assignments, and reveal recipients through an interactive card experience.
+Secret Santa, Sorted is a Python-based web application that helps groups organize Secret Santa gift exchanges. Create a group, add participants, set gift rules, generate assignments, and reveal each person's secret recipient through an interactive card-reveal experience.
 
 ## ✨ Features
 
-- 🎄 Group Creation and gift budgets
-- 👥 Participant management
-- 🚫 Custom pairing exclusions
-- 🎯 Fair assignments with no self-pairings
-- 🃏 Interactive card-by-card reveal
-- 🎲 Special pairing rules and challenges
-- 🔄 Participant dropout recovery
-- 🛡️ Input validation
+- **Group Setup** – Create a draw with a group name and gift budget.
+- **Participant Management** – Add participants individually and manage the roster.
+- **Gift Rules** – Configure exclusions to prevent specific pairings.
+- **Fair Assignments** – Generate valid Secret Santa assignments while preventing self-assignment.
+- **Interactive Reveal** – Reveal recipients one at a time using a card-flip experience.
+- **Optional Pairing Commands** – Add extra rules or fun challenges to the draw.
+- **Dropout Recovery** – Regenerate assignments when a participant drops out while preserving valid existing assignments where possible.
+- **Input Validation** – Handle duplicate names, invalid participants, and impossible assignment combinations.
 
-## 🤖 AI Co-Pilot
+## 🛠️ Tech Stack
 
-Powered by **Strands Agents** and **Groq** model inference.
-
-- 🎁 Creative gift challenges
-- 💡 Three budget-aware gift ideas
-- 🎉 Group activities
-- 📋 Organizer tips
-
-*Gift prices are AI-generated estimates, not live retailer prices.*
-
-**AWS integration:** Uses the AWS open-source Strands Agents framework locally. Groq provides model inference. No AWS cloud deployment or Amazon Bedrock integration is currently used.
-
-## 🛠️ Built With
-
-| Technology | Purpose |
-|---|---|
-| Python | Application logic |
-| Streamlit | Web interface |
-| Strands Agents | AI agent framework |
-| Groq API | Model inference |
-| Pytest | Automated testing |
+- **Python** – Core application logic
+- **Streamlit** – Interactive web interface
+- **Pytest** – Automated testing
 
 ## 🚀 Getting Started
 
-Clone the repository:
+### 1. Clone the repository
 
-    git clone https://github.com/SaiMadhavReddy-C/secret-santa-sorted.git
-    cd secret-santa-sorted
+```bash
+git clone https://github.com/SaiMadhavReddy-C/secret-santa-sorted.git
+cd secret-santa-sorted
+```
 
-Create a virtual environment:
+### 2. Create a virtual environment
 
-    python3 -m venv .venv
-    source .venv/bin/activate
+```bash
+python3 -m venv .venv
+```
 
-Install dependencies:
+Activate it:
 
-    pip install -r requirements.txt
+**macOS / Linux**
+```bash
+source .venv/bin/activate
+```
 
-Configure AI (optional):
+**Windows**
+```bash
+.venv\Scripts\activate
+```
 
-    export GROQ_API_KEY="your_groq_api_key"
+### 3. Install dependencies
 
-Never commit your API key.
+```bash
+pip install -r requirements.txt
+```
 
-Run the application:
+### 4. Run the application
 
-    streamlit run app.py
+```bash
+streamlit run app.py
+```
 
-Open http://localhost:8501
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:8501
+```
 
 ## 🧪 Run Tests
 
-    PYTHONPATH=. python -m pytest -q
+Run the automated test suite:
+
+```bash
+PYTHONPATH=. python -m pytest -q
+```
+
+The tests cover assignment generation, exclusion rules, invalid inputs, impossible combinations, and dropout recovery.
 
 ## 📁 Project Structure
 
-    secret-santa-sorted/
-    ├── app.py
-    ├── santa_engine.py
-    ├── santa_agent.py
-    ├── requirements.txt
-    ├── tests/
-    ├── data/
-    └── README.md
+```text
+secret-santa-sorted/
+│
+├── app.py              # Streamlit application and interface
+├── santa_engine.py     # Secret Santa assignment logic
+├── santa_agent.py      # Agent-related module
+├── requirements.txt    # Python dependencies
+├── tests/
+│   └── test_engine.py  # Automated engine tests
+├── data/
+│   └── .gitkeep
+├── README.md
+└── .gitignore
+```
 
 ## 🎁 How It Works
 
-1. Create your group.
-2. Set the gift budget.
-3. Add participants.
-4. Configure exclusions and special rules.
-5. Generate assignments.
-6. Reveal recipients one by one.
-7. Enjoy the gift exchange!
+1. Create a Secret Santa group.
+2. Set the group name and gift budget.
+3. Add participants to the roster.
+4. Configure exclusions and optional challenges.
+5. Generate the Secret Santa draw.
+6. Let participants reveal their assigned recipients one at a time.
+
+**Note:** The interactive reveal is designed for a shared device. Participants should take turns and avoid viewing one another's revealed cards.
 
 ## 🔒 Privacy Note
 
-The reveal experience is designed for a shared device. Individual authenticated accounts and private assignment delivery are not currently provided.
+This project is designed as a lightweight group-based Secret Santa application. The current shared-device reveal flow is not a substitute for individual authenticated accounts or private delivery of assignments.
 
-## 👨‍💻 Created By
+## 👨‍💻 Author
 
 **Sai Madhav Reddy Challa**
 
 GitHub: [@SaiMadhavReddy-C](https://github.com/SaiMadhavReddy-C)
 
-**Because the best gifts come with a little mystery.** 🎅🎄
+---
+
+*Built to make Secret Santa planning easier, fairer, and more fun. 🎄*
+
